@@ -3,163 +3,127 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Portfolio Herdi Widnyana</title>
 
-    <!-- CSS PERTEMUAN 4 -->
+    <!-- CSS PERTEMUAN 4, 5, 6, DAN 7 -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- RESPONSIVE VIEWPORT -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
 
-    <!-- ================================= -->
-    <!-- HEADER: KEPALA HALAMAN -->
-    <!-- ================================= -->
-
+    <!-- HEADER -->
     <header class="header">
-
         <h1 class="judul">Portfolio Herdi Widnyana</h1>
 
         <p>Selamat datang di halaman portfolio saya.</p>
 
+        <span class="badge-status">Mahasiswa</span>
     </header>
 
-
-    <!-- ================================= -->
-    <!-- NAV: MENU NAVIGASI -->
-    <!-- ================================= -->
-
+    <!-- NAVIGASI -->
     <nav class="navigasi">
-
         <a href="#home">Home</a>
         <a href="#about">Tentang Saya</a>
         <a href="#hobbies">Hobi</a>
         <a href="#skills">Skill</a>
         <a href="#social">Media Sosial</a>
         <a href="#contact">Kontak</a>
-
     </nav>
 
-
-    <!-- ================================= -->
-    <!-- MAIN: KONTEN UTAMA -->
-    <!-- ================================= -->
-
+    <!-- KONTEN UTAMA -->
     <main class="container">
 
-
+        <!-- HOME DAN TENTANG SAYA -->
         <div class="intro-layout">
-            <!-- ================================= -->
-        <!-- SECTION: HOME -->
-        <!-- ================================= -->
 
-        <section id="home" class="section">
+            <section id="home" class="section card">
+                <h2 class="judul-section">Home</h2>
 
-            <h2 class="judul-section">Home</h2>
+                <h3>Halo, Saya Herdi Widnyana</h3>
 
-            <h3>Halo, Saya Herdi Widnyana</h3>
+                <p id="pesanInteraktif">
+                    Saya mahasiswa Program Studi
+                    <strong>Teknik Informatika</strong> semester 3.
+                    Saya tertarik mempelajari teknologi
+                    dan pengembangan website.
+                </p>
 
-            <p>
-                Nama saya adalah Herdi Widnyana<br>
-                Saya mahasiswa Program Studi Teknik Informatika semester 3<br>
-                NIM saya, 5520125050
-            </p>
+                <img class="foto-profil" src="foto/herdi.jpeg" alt="Foto Profil Herdi" width="200">
 
-            <img class="foto-profil" src="foto/herdi.jpeg" alt="Foto Profil Herdi" width="200">
+                <!-- TOMBOL DOM DAN EVENT -->
+                <div class="interaksi">
+                    <button type="button" id="tombolInteraktif">
+                        Ubah Pesan
+                    </button>
 
-        </section>
+                    <button type="button" id="tombolWarna">
+                        Ubah Warna Teks
+                    </button>
+                </div>
+            </section>
 
+            <section id="about" class="section card">
+                <h2 class="judul-section">Tentang Saya</h2>
 
-        <!-- ================================= -->
-        <!-- SECTION: TENTANG SAYA -->
-        <!-- ================================= -->
+                <p>
+                    Nama saya <strong>Herdi Widnyana</strong>.
+                    Saya mahasiswa STMIK Adhi Guna dengan NIM
+                    <strong>5520125050</strong>.
+                </p>
 
-        <section id="about" class="section">
-
-            <h2 class="judul-section">Tentang Saya</h2>
-
-            <p>
-                HAI NAMA SAYA HERDI, UMUR SAYA 21 TAHUN<br> 
-                SAYA SEKARANG KULIAH DI STMIK ADHI GUNA.<br>
-                MOTO HIDUP SAYA:<br>
-                 <strong>ORANG SUKSES ITU BUKAN ORANG YANG SELALU <br>
-                MENANG, TAPI ORANG YANG SELALU LOSE BETTER.</strong>
-            </p>
-
-        </section>
-
+                <p>
+                    Umur saya 21 tahun.<br>
+                    Moto hidup saya:<br>
+                    <em>Orang sukses itu bukan orang yang selalu
+                    menang, tapi orang yang selalu lose better.</em>
+                </p>
+            </section>
 
         </div>
 
-        <div class="intro-layout">
-            <!-- ================================= -->
-        <!-- SECTION: HOBI -->
-        <!-- ================================= -->
-
-        <section id="hobbies" class="section">
-
+        <!-- HOBI -->
+        <section id="hobbies" class="section card">
             <h2 class="judul-section">Hobi Saya</h2>
 
             <ul>
-                <li>MAIN CATUR</li>
+                <li>Main Catur</li>
                 <li>Main ML</li>
-                <li>NONTON</li>
+                <li>Nonton</li>
             </ul>
-
         </section>
 
-
-        <!-- ================================= -->
-        <!-- SECTION: SKILL -->
-        <!-- ================================= -->
-
-        <section id="skills" class="section">
-
+        <!-- SKILL -->
+        <section id="skills" class="section card">
             <h2 class="judul-section">Skill Saya</h2>
 
             <ol>
-                <li>EDITING CAP CUT</li>
-                <li>ALL ROLE</li>
-                <li>MAMPU MENGHENTIKAN HUJAN</li>
+                <li>Editing CapCut</li>
+                <li>All Role</li>
+                <li>Mampu Menghentikan Hujan</li>
             </ol>
-
         </section>
 
-
-        <!-- ================================= -->
-        <!-- SECTION: MEDIA SOSIAL -->
-        <!-- ================================= -->
-
-        <section id="social" class="section">
-
+        <!-- MEDIA SOSIAL -->
+        <section id="social" class="section card">
             <h2 class="judul-section">Media Sosial</h2>
 
             <p>
-                <a href="https://www.instagram.com/herdddy?knvt=MTNhMWhpMXllbnJjag%3D%3D&utm_source=qr">
+                <a href="https://www.instagram.com/herdddy?knvt=MTNhMWhpMXllbnJjag%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
                     Instagram
                 </a>
             </p>
 
             <p>
-                <a href="https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg?si=ab06172c2af04260">
+                <a href="https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg?si=ab06172c2af04260" target="_blank" rel="noopener noreferrer">
                     Musik Favorit
                 </a>
             </p>
-
         </section>
 
-        </div>
-
-
-        <!-- ================================= -->
-        <!-- SECTION: FORM KONTAK -->
-        <!-- ================================= -->
-
-        <section id="contact" class="section">
-
+        <!-- FORM KONTAK -->
+        <section id="contact" class="section card">
             <h2 class="judul-section">Hubungi Saya</h2>
 
             <p>
@@ -169,61 +133,38 @@
 
             <form action="#" method="post" class="form-kontak">
 
-                <!-- Input Nama -->
                 <div class="form-group">
-
                     <label for="nama">Nama Lengkap:</label>
-
                     <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
-
                 </div>
 
-
-                <!-- Input Email -->
                 <div class="form-group">
-
                     <label for="email">Email:</label>
-
                     <input type="email" id="email" name="email" placeholder="Masukkan email" required>
-
                 </div>
 
-
-                <!-- Input Pesan -->
                 <div class="form-group">
-
                     <label for="pesan">Pesan:</label>
-
                     <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan kamu" required></textarea>
-
                 </div>
 
-
-                <!-- Tombol Kirim -->
                 <button type="submit" class="tombol-kirim">
                     Kirim Pesan
                 </button>
 
             </form>
-
         </section>
 
     </main>
 
-
-    <!-- ================================= -->
-    <!-- FOOTER: BAGIAN PENUTUP -->
-    <!-- ================================= -->
-
+    <!-- FOOTER -->
     <footer class="footer">
-
         <p>
-            &copy; 2026 Portfolio HERDI.
-            Dibuat menggunakan HTML dan CSS.
+            &copy; 2026 Portfolio Herdi Widnyana.
         </p>
-
     </footer>
 
+    <!-- JAVASCRIPT PERTEMUAN 9, 10, DAN 11 -->
     <script src="script.js"></script>
 
 </body>
