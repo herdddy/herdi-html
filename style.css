@@ -1,0 +1,294 @@
+/* ================================= */
+/* 1. SELECTOR ELEMENT */
+/* ================================= */
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* ================================= */
+/* 2. HEADER */
+/* ================================= */
+
+.header {
+    background-color: #298d83;
+    color: rgb(255, 255, 255);
+
+    text-align: center;
+
+    padding: 25px;
+    margin-bottom: 20px;
+
+    border: 2px solid #ffffff;
+}
+
+
+/* ================================= */
+/* 3. JUDUL */
+/* ================================= */
+
+.judul {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+
+/* ================================= */
+/* 4. SECTION */
+/* ================================= */
+
+.section {
+    background-color: #ffffff;
+    color: #000000;
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+    border: 1px solid #c9d8ee;
+}
+
+
+/* ================================= */
+/* 5. JUDUL SECTION */
+/* ================================= */
+
+.judul-section {
+    color: #298d83;
+    font-size: 24px;
+}
+
+
+/* ================================= */
+/* 6. NAVIGASI */
+/* ================================= */
+
+nav {
+    background-color: #39393956;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* ================================= */
+/* 7. LINK */
+/* ================================= */
+
+a {
+    color: #298d83;
+    font-weight: bold;
+}
+
+
+/* ================================= */
+/* 8. GAMBAR */
+/* ================================= */
+
+img {
+    border: 3px solid #298d83;
+}
+
+
+/* ================================= */
+/* 9. FORM KONTAK */
+/* ================================= */
+
+.form-kontak {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+
+/* Mengatur setiap kelompok form */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+/* Mengatur label */
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-weight: bold;
+    color: #000000;
+}
+
+
+/* Mengatur input dan textarea */
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+
+    border: 1px solid #c9d8ee;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+}
+
+
+/* Mengatur area pesan */
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* Mengatur tombol kirim */
+
+.tombol-kirim {
+    background-color: #298d83;
+    color: #000000;
+
+    padding: 12px 24px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+
+/* Efek tombol */
+
+.tombol-kirim:hover {
+    background-color: #ffffff;
+}
+
+
+/* ================================= */
+/* 10. NAVIGASI FLEXBOX */
+/* ================================= */
+
+.navigasi {
+    display: flex;
+
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+/* Menghilangkan garis bawah */
+
+.navigasi a {
+    text-decoration: none;
+}
+
+
+/* Efek saat kursor diarahkan */
+
+.navigasi a:hover {
+    color: #ffffff;
+}
+
+
+/* ================================= */
+/* 11. INTRO LAYOUT */
+/* ================================= */
+
+.intro-layout {
+    display: flex;
+
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+
+    gap: 20px;
+}
+
+
+/* Membagi ruang section */
+
+.intro-layout .section {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* ================================= */
+/* 12. FOTO PROFIL */
+/* ================================= */
+
+.foto-profil {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ================================= */
+/* 13. RESPONSIVE TABLET DAN SMARTPHONE */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Mengurangi padding body */
+
+    body {
+        padding: 10px;
+    }
+
+
+    /* Mengecilkan ukuran judul */
+
+    .judul {
+        font-size: 24px;
+    }
+
+
+    /* Mengatur navigasi */
+
+    .navigasi {
+        gap: 10px;
+    }
+
+
+    /* Mengubah layout menjadi kolom */
+
+    .intro-layout {
+        flex-direction: column;
+    }
+
+
+    /* Mengatur padding section */
+
+    .section {
+        padding: 15px;
+    }
+
+
+    /* Mengatur gambar */
+
+    .foto-profil {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Mengatur form */
+
+    .form-kontak {
+        max-width: 100%;
+    }
+
+}
